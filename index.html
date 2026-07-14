@@ -1,0 +1,145 @@
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adebayo Basit Tolani — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Portfolio — 2026</p>
+      <h1>Adebayo Basit<br>Tolani</h1>
+      <p class="hero-role">Full-stack developer building web applications end to end — from database to deployment. I like shipping things that work under real conditions, not just in a demo.</p>
+      <div class="hero-links">
+        <a href="#projects" class="btn btn-primary">See the work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="horizon" aria-hidden="true">
+      <svg viewBox="0 0 800 120" preserveAspectRatio="none">
+        <circle class="sun" cx="400" cy="90" r="34"></circle>
+        <path d="M0,90 L800,90" class="horizon-line"></path>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section about" id="about">
+      <div class="section-inner">
+        <p class="section-label">01 — About</p>
+        <h2>What I build</h2>
+        <p class="lede">I build full-stack web applications, from front-end interfaces to backend APIs and databases. My most recent project, FarmWeather, took a product from idea to a deployed, working platform — handling everything from form validation to authentication flows to a security remediation along the way. I'm currently deepening my skills in data tools like SQL and Python.</p>
+        <div class="stat-row">
+          <div class="stat">
+            <span class="stat-number">3</span>
+            <span class="stat-label">deployed projects, front to back</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">technologies across the stack</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">1</span>
+            <span class="stat-label">full security remediation shipped</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-inner">
+        <p class="section-label">02 — Built</p>
+        <h2>Selected work</h2>
+
+        <article class="project-card">
+          <div class="project-text">
+            <p class="project-tag">Full-stack · React, Node, MongoDB</p>
+            <h3>FarmWeather</h3>
+            <p>A weather application built for farmers, pairing live forecasts with a city-autocomplete search backed by the Open-Meteo geocoding API. Deployed with a React frontend on Vercel and a Node/Express API on Render, connected to MongoDB Atlas.</p>
+            <ul class="project-details">
+              <li>Form validation with Formik and Yup across all user inputs</li>
+              <li>Forgot-password and reset flow built on Brevo's HTTP API after Render's free tier blocked outbound SMTP</li>
+              <li>Full credential rotation and remediation after a security review</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/tade05" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-text">
+            <p class="project-tag">Front-end · JavaScript</p>
+            <h3>Quiz App</h3>
+            <p>A 20-question multiple-choice quiz with three difficulty levels, a 10-minute countdown timer, and question navigation that lets users skip and return to questions before submitting.</p>
+            <ul class="project-details">
+              <li>Results screen tracking final score, time used, and skipped questions</li>
+              <li>Persistent high-score tracking across sessions</li>
+              <li>Difficulty selection (easy, medium, hard) before each attempt</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://quiz-app-theta-rose.vercel.app/" target="_blank" rel="noopener">View live →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-text">
+            <p class="project-tag">Front-end · REST API integration</p>
+            <h3>THELOTS</h3>
+            <p>A product catalog site built against the Fake Store API, with search to help users find items quickly across the full product listing.</p>
+            <ul class="project-details">
+              <li>Live product data pulled from an external REST API</li>
+              <li>Search functionality across the catalog</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://api-assignment-steel.vercel.app/" target="_blank" rel="noopener">View live →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-inner">
+        <p class="section-label">03 — Toolkit</p>
+        <h2>What I work with</h2>
+        <div class="skill-groups skill-groups-2">
+          <div class="skill-group">
+            <h3>Building</h3>
+            <p>HTML, CSS, JavaScript, React, Node.js, Express, MongoDB</p>
+          </div>
+          <div class="skill-group">
+            <h3>Learning</h3>
+            <p>SQL, Python, Power BI, Tableau</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-inner">
+        <p class="section-label">04 — Reach out</p>
+        <h2>Let's talk</h2>
+        <p class="lede">Open to front-end and full-stack developer roles where I can keep building and shipping.</p>
+        <div class="contact-links">
+          <a href="mailto:temitade11@gmail.com">temitade11@gmail.com</a>
+          <a href="tel:+2349046313094">+234 904 631 3094</a>
+          <a href="https://github.com/tade05" target="_blank" rel="noopener">github.com/tade05</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Lagos, Nigeria</p>
+  </footer>
+
+</body></html>
